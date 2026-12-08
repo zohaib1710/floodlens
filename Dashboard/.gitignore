@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+tests/__pycache__/
+tests/test-work-*/
+tests/model-work-*/
+tests/perf-model/
+*.pyc

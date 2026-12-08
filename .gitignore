@@ -1,0 +1,12 @@
+Library/
+Temp/
+Logs/
+UserSettings/
+Obj/
+Build/
+*.csproj
+*.sln
+.vscode/
+.venv/
+__pycache__/
+*.pyc
